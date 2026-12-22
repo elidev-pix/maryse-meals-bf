@@ -1,0 +1,450 @@
+[
+ {
+  "id": "m0",
+  "category": "Plats Salés Cuisinés",
+  "name": "Lasagne",
+  "prices": [
+   5500,
+   8500
+  ]
+ },
+ {
+  "id": "m1",
+  "category": "Plats Salés Cuisinés",
+  "name": "Hachis Parmentier",
+  "prices": [
+   8500
+  ]
+ },
+ {
+  "id": "m2",
+  "category": "Plats Salés Cuisinés",
+  "name": "Gratin Dauphinois (Végétarien)",
+  "prices": [
+   4700
+  ]
+ },
+ {
+  "id": "m3",
+  "category": "Plats Salés Cuisinés",
+  "name": "Gratin Savoyard (Jambon moyen)",
+  "prices": [
+   7200
+  ]
+ },
+ {
+  "id": "m4",
+  "category": "Plats Salés Cuisinés",
+  "name": "Gratin Max",
+  "prices": [
+   12500
+  ]
+ },
+ {
+  "id": "m5",
+  "category": "Plats Salés Cuisinés",
+  "name": "6 Pastels Viande/Poisson",
+  "prices": [
+   2500
+  ]
+ },
+ {
+  "id": "m6",
+  "category": "Plats Salés Cuisinés",
+  "name": "10 Pastels (fromage)",
+  "prices": [
+   4200,
+   5500
+  ]
+ },
+ {
+  "id": "m7",
+  "category": "Plats Salés Cuisinés",
+  "name": "6 Batbouts Viande/Possion",
+  "prices": [
+   2500
+  ]
+ },
+ {
+  "id": "m8",
+  "category": "Plats Salés Cuisinés",
+  "name": "Shawarma",
+  "prices": [
+   3000
+  ]
+ },
+ {
+  "id": "m9",
+  "category": "Plats Salés Cuisinés",
+  "name": "6 Chees Naans Viande/Jambon",
+  "prices": [
+   3500
+  ]
+ },
+ {
+  "id": "m10",
+  "category": "Plats Salés Cuisinés",
+  "name": "10 Oeufs écossais",
+  "prices": [
+   5000
+  ]
+ },
+ {
+  "id": "m11",
+  "category": "Plats Salés Cuisinés",
+  "name": "15 Mini Pizza/Pizza",
+  "prices": [
+   5000
+  ]
+ },
+ {
+  "id": "m12",
+  "category": "Plats Salés Cuisinés",
+  "name": "Burger/Frite",
+  "prices": [
+   2500,
+   3500
+  ]
+ },
+ {
+  "id": "m13",
+  "category": "Plats Salés Cuisinés",
+  "name": "25 Nems",
+  "prices": [
+   5000
+  ]
+ },
+ {
+  "id": "m14",
+  "category": "Plats Salés Cuisinés",
+  "name": "Bol de Frite/Viande/Saucisse/Poulet",
+  "prices": [
+   3500,
+   6900
+  ]
+ },
+ {
+  "id": "m15",
+  "category": "Plats Salés Cuisinés",
+  "name": "3 Poulets Panés + BDF",
+  "prices": [
+   4500
+  ]
+ },
+ {
+  "id": "m16",
+  "category": "Plats Salés Cuisinés",
+  "name": "4 Poulets Panés + BDF",
+  "prices": [
+   5000
+  ]
+ },
+ {
+  "id": "m17",
+  "category": "Plats Salés Cuisinés",
+  "name": "5 Poulets Panés + BDF",
+  "prices": [
+   5500
+  ]
+ },
+ {
+  "id": "m18",
+  "category": "Plats Salés Cuisinés",
+  "name": "46 Poulets Panés + BDF",
+  "prices": [
+   6000
+  ]
+ },
+ {
+  "id": "m19",
+  "category": "Pâtisserie",
+  "name": "Croissant-TG (25)",
+  "prices": [
+   450
+  ]
+ },
+ {
+  "id": "m20",
+  "category": "Pâtisserie",
+  "name": "Croissant-TD",
+  "prices": [
+   500
+  ]
+ },
+ {
+  "id": "m21",
+  "category": "Pâtisserie",
+  "name": "Pain au chocolat-TG (25)",
+  "prices": [
+   550
+  ]
+ },
+ {
+  "id": "m22",
+  "category": "Pâtisserie",
+  "name": "Pain au raisin-TG",
+  "prices": [
+   550
+  ]
+ },
+ {
+  "id": "m23",
+  "category": "Pâtisserie",
+  "name": "Pain au chocolat-TD",
+  "prices": [
+   600
+  ]
+ },
+ {
+  "id": "m24",
+  "category": "Pâtisserie",
+  "name": "Pain au raisin-TD",
+  "prices": [
+   600
+  ]
+ },
+ {
+  "id": "m25",
+  "category": "Pâtisserie",
+  "name": "Friand-TG (25)",
+  "prices": [
+   700
+  ]
+ },
+ {
+  "id": "m26",
+  "category": "Pâtisserie",
+  "name": "Friand-TD",
+  "prices": [
+   800
+  ]
+ },
+ {
+  "id": "m27",
+  "category": "Crêperie",
+  "name": "Crêpes natures",
+  "prices": [
+   1950
+  ]
+ },
+ {
+  "id": "m28",
+  "category": "Crêperie",
+  "name": "Crêpes chocolat natures",
+  "prices": [
+   2800
+  ]
+ },
+ {
+  "id": "m29",
+  "category": "Crêperie",
+  "name": "Crêpes spéciales",
+  "prices": [
+   3700
+  ]
+ },
+ {
+  "id": "m30",
+  "category": "Crêperie",
+  "name": "Crêpes champagnardes",
+  "prices": [
+   5500
+  ]
+ },
+ {
+  "id": "m31",
+  "category": "Crêperie",
+  "name": "Crêpes méditeranéennes",
+  "prices": [
+   6000
+  ]
+ },
+ {
+  "id": "m32",
+  "category": "Crêperie",
+  "name": "Crêpes grillées/pannées",
+  "prices": [
+   7000
+  ]
+ },
+ {
+  "id": "m33",
+  "category": "Crêperie",
+  "name": "Crêpes spicy douce",
+  "prices": [
+   6900
+  ]
+ },
+ {
+  "id": "m34",
+  "category": "Crêperie",
+  "name": "Crêpes mixtes/pannées",
+  "prices": [
+   7000
+  ]
+ },
+ {
+  "id": "m35",
+  "category": "Crêperie",
+  "name": "Crêpes nutella",
+  "prices": [
+   5600
+  ]
+ },
+ {
+  "id": "m36",
+  "category": "Tagliatelles",
+  "name": "Tagliatelles nutella",
+  "prices": [
+   5600
+  ]
+ },
+ {
+  "id": "m37",
+  "category": "Tagliatelles",
+  "name": "Tagliatelles Salés",
+  "prices": [
+   5000
+  ]
+ },
+ {
+  "id": "m38",
+  "category": "Maryse's Cakes",
+  "name": "12 Cup Cakes",
+  "prices": [
+   6500
+  ]
+ },
+ {
+  "id": "m39",
+  "category": "Maryse's Cakes",
+  "name": "12 Fondants Au Chocolat",
+  "prices": [
+   6000
+  ]
+ },
+ {
+  "id": "m40",
+  "category": "Maryse's Cakes",
+  "name": "Gâteaux Glacé",
+  "prices": [
+   6000
+  ]
+ },
+ {
+  "id": "m41",
+  "category": "Maryse's Cakes",
+  "name": "Crêpes Roulées",
+  "prices": [
+   3000
+  ]
+ },
+ {
+  "id": "m42",
+  "category": "Maryse's Cakes",
+  "name": "Pancakes",
+  "prices": [
+   3000,
+   3500
+  ]
+ },
+ {
+  "id": "m43",
+  "category": "Maryse's Cakes",
+  "name": "Gâteaux d'Anniversaire",
+  "prices": [
+   6500,
+   7000
+  ]
+ },
+ {
+  "id": "m44",
+  "category": "Coups de cœur",
+  "name": "Bento Cake",
+  "prices": [
+   7500
+  ],
+  "image": "bento_cake.jpg"
+ },
+ {
+  "id": "m45",
+  "category": "Coups de cœur",
+  "name": "Pastels",
+  "prices": [
+   4200
+  ],
+  "image": "pastel.jpg"
+ },
+ {
+  "id": "m46",
+  "category": "Coups de cœur",
+  "name": "Gâteau d'anniversaire",
+  "prices": [
+   6500
+  ],
+  "image": "birthday.jpg"
+ },
+ {
+  "id": "m47",
+  "category": "Coups de cœur",
+  "name": "Croissants",
+  "prices": [
+   500
+  ],
+  "image": "real_croissant.jpg"
+ },
+ {
+  "id": "m48",
+  "category": "Coups de cœur",
+  "name": "Crêpes au chocolat",
+  "prices": [
+   2800
+  ],
+  "image": "chocolate.jpg"
+ },
+ {
+  "id": "m49",
+  "category": "Coups de cœur",
+  "name": "Friand",
+  "prices": [
+   800
+  ],
+  "image": "friand.jpg"
+ },
+ {
+  "id": "m50",
+  "category": "Coups de cœur",
+  "name": "Lasagne",
+  "prices": [
+   5500
+  ],
+  "image": "lasagne.jpg"
+ },
+ {
+  "id": "m51",
+  "category": "Coups de cœur",
+  "name": "Mini Pizza",
+  "prices": [
+   5000
+  ],
+  "image": "mini.jpg"
+ },
+ {
+  "id": "m52",
+  "category": "Coups de cœur",
+  "name": "Gâteau",
+  "prices": [
+   10500
+  ],
+  "image": "G10500.jpg"
+ },
+ {
+  "id": "m53",
+  "category": "Coups de cœur",
+  "name": "Gâteau",
+  "prices": [
+   12000
+  ],
+  "image": "G12000.jpg"
+ }
+]
